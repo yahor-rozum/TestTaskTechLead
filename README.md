@@ -3,8 +3,7 @@
 ## Your task
 
 This service is about to go to production. Get to know the codebase, find what's
-wrong and rank it by production impact. Fix the two or three most important
-issues, then implement FEATURE.md. Fakes/ is scaffolding, leave it alone.
+wrong. Fakes/ is scaffolding, leave it alone.
 
 ## What it does
 
