@@ -1,0 +1,40 @@
+@baseUrl = http://localhost:5080
+
+### Health
+GET {{baseUrl}}/health
+
+### List supported pairs
+GET {{baseUrl}}/api/pairs
+
+### Get the full surface for a pair
+GET {{baseUrl}}/api/surfaces/EURUSD
+
+### Get an interpolated vol (tenor between quoted tenors, strike between quoted strikes)
+GET {{baseUrl}}/api/surfaces/EURUSD/vol?tenor=4M&strike=1.09
+
+### Get a vol for a 3-year tenor
+GET {{baseUrl}}/api/surfaces/USDJPY/vol?tenor=3Y&strike=150
+
+### Upload quotes for a pair (same format as the upstream market data API)
+POST {{baseUrl}}/api/surfaces/EURGBP/quotes
+Content-Type: application/json
+
+{
+  "quotes": [
+    { "tenor": "1M", "strike": 0.83, "vol": 5.22 },
+    { "tenor": "1M", "strike": 0.85, "vol": 5.08 },
+    { "tenor": "1M", "strike": 0.87, "vol": 5.31 },
+    { "tenor": "3M", "strike": 0.83, "vol": 5.30 },
+    { "tenor": "3M", "strike": 0.85, "vol": 5.18 },
+    { "tenor": "3M", "strike": 0.87, "vol": 5.42 },
+    { "tenor": "1Y", "strike": 0.83, "vol": 5.75 },
+    { "tenor": "1Y", "strike": 0.85, "vol": 5.62 },
+    { "tenor": "1Y", "strike": 0.87, "vol": 5.88 }
+  ]
+}
+
+### Refresh every pair from upstream
+POST {{baseUrl}}/api/surfaces/refresh
+
+### OpenAPI document
+GET {{baseUrl}}/openapi/v1.json

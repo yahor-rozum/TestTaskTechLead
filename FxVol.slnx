@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FxVol.Api/FxVol.Api.csproj" />
+    <Project Path="src/FxVol.Core/FxVol.Core.csproj" />
+    <Project Path="src/FxVol.Infrastructure/FxVol.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FxVol.Tests/FxVol.Tests.csproj" />
+  </Folder>
+</Solution>
